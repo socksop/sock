@@ -1,0 +1,31 @@
+cd "/workspaces/6rrtiupippi/7777's Headless" 
+npm install 
+npm start
+
+
+
+https://cautious-sniffle-5vqw6pjjwjrxhv4gr.github.dev/    firefox
+
+
+https://ominous-space-robot-r7gj9vqqj9gw2rq5.github.dev/     firefox
+
+
+
+https://sturdy-umbrella-vp66vj4g4575f6q4.github.dev/     chrome
+
+
+https://animated-chainsaw-r757vq7j94q36xx.github.dev/     chrome
+
+
+https://crispy-space-fiesta-69qgjr4p67qxhrx54.github.dev/   edge
+
+
+https://humble-space-umbrella-5gjqw4x96rw4h7prv.github.dev/    edge
+
+
+https://super-duper-space-fishstick-9677jgq7vrrxfw4j.github.dev    opera
+
+
+https://literate-engine-jrjjqp4j6pp73pv4r.github.dev     opera
+
+
